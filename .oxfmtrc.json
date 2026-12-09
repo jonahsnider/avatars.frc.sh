@@ -1,5 +1,5 @@
 {
-	"ignorePatterns": ["pnpm-lock.yaml", "worker-configuration.d.ts"],
+	"ignorePatterns": ["pnpm-lock.yaml"],
 	"singleQuote": true,
 	"useTabs": true,
 	"printWidth": 120

@@ -1,5 +1,7 @@
 {
 	"$schema": "./node_modules/knip/schema.json",
+	// cloudflare.config.ts is loaded by the cf CLI, which Knip has no plugin for
+	"entry": ["cloudflare.config.ts", "src/index.ts"],
 	// cloudflare:test is provided by @cloudflare/vitest-plugin
 	"ignoreDependencies": ["cloudflare"],
 }

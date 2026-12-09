@@ -47,13 +47,13 @@ pnpm check
 Create the production R2 bucket once:
 
 ```sh
-pnpm exec wrangler r2 bucket create frc-avatars
+pnpm exec cf r2 buckets create --name frc-avatars
 ```
 
 Configure the production secret:
 
 ```sh
-pnpm exec wrangler secret put TBA_AUTH_KEY
+pnpm exec cf workers secrets update TBA_AUTH_KEY --worker avatars-frc-sh --type secret_text --text "$TBA_AUTH_KEY"
 ```
 
 Then deploy the Worker and its `avatars.frc.sh` custom domain:
@@ -62,7 +62,7 @@ Then deploy the Worker and its `avatars.frc.sh` custom domain:
 pnpm deploy
 ```
 
-The custom domain must not already have a conflicting DNS record. Wrangler creates the required DNS record and certificate during deployment.
+The custom domain must not already have a conflicting DNS record. `cf deploy` creates the required DNS record and certificate during deployment.
 
 ## Cache behavior
 
@@ -84,4 +84,4 @@ There is intentionally no daily bulk job. A bulk refresh would issue thousands o
 
 Current and year-specific avatars use separate R2 keys. Requesting a historical avatar never changes the default current avatar.
 
-Workers Cache is enabled in `wrangler.jsonc` and caches responses before the Worker executes. Hono's cache middleware is intentionally not used because it relies on the lower-level, data-center-local Cache API and would duplicate this cache layer.
+Workers Cache is enabled in `cloudflare.config.ts` and caches responses before the Worker executes. Hono's cache middleware is intentionally not used because it relies on the lower-level, data-center-local Cache API and would duplicate this cache layer.
