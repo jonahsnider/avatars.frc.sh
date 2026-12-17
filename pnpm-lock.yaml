@@ -208,8 +208,8 @@ importers:
         specifier: 2.1.1
         version: 2.1.1(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261210.1)
       '@cloudflare/vitest-plugin':
-        specifier: 1.12.0
-        version: 1.12.0(@types/node@26.6.12)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(msw@2.15.0(@types/node@26.6.12)(typescript@7.0.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
+        specifier: 1.12.1
+        version: 1.12.1(@types/node@26.6.12)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(msw@2.15.0(@types/node@26.6.12)(typescript@7.0.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
       '@msw/cloudflare':
         specifier: 0.1.0
         version: 0.1.0(msw@2.15.0(@types/node@26.6.12)(typescript@7.0.2))
@@ -277,8 +277,8 @@ packages:
     peerDependencies:
       vite: ^7.0.0 || ^8.0.0
 
-  '@cloudflare/vitest-plugin@1.12.0':
-    resolution: {integrity: sha512-MXl/IaNWqH9j0M4Hwtx3OmcRFTBzIkRbV1Zvw9ocITzZbH8UmqDDg6kFMsvmhJX9hhxvsnR1XkripZH6rML+FQ==}
+  '@cloudflare/vitest-plugin@1.12.1':
+    resolution: {integrity: sha512-r5dtR6paeGzGox89u7euT9iMsalNN2I0zl93VID7aeD5ziAf4OGMSM2V+e3f4kqc6XX0JgAksRj45+tWb/YF/Q==}
     peerDependencies:
       vitest: ^4.1.0 || ^5.0.0
 
@@ -1858,15 +1858,6 @@ packages:
       kerberos:
         optional: true
 
-  miniflare@5.20261210.0:
-    resolution: {integrity: sha512-qATBxbLkP/KME6jti28OziYu9PAIbVhbFVmrY4SAbWfl1dkgWC2xKlekh5LzflY5QxROwqq/rsf6FMbrEtyB+w==}
-    engines: {node: '>=22.19.0'}
-    peerDependencies:
-      kerberos: ^2.0.0
-    peerDependenciesMeta:
-      kerberos:
-        optional: true
-
   miniflare@5.20261210.1:
     resolution: {integrity: sha512-99I5jhJJ+bUEbyVu/oZDpn3nPygYVetOg7HzWEqIKDQn2lC5wvJ7oAxSMl0IoZ1Yk4ELrCa2PXDtsAm/GGR8NQ==}
     engines: {node: '>=22.19.0'}
@@ -2328,11 +2319,11 @@ snapshots:
       - utf-8-validate
       - workerd
 
-  '@cloudflare/vitest-plugin@1.12.0(@types/node@26.6.12)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(msw@2.15.0(@types/node@26.6.12)(typescript@7.0.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))':
+  '@cloudflare/vitest-plugin@1.12.1(@types/node@26.6.12)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(msw@2.15.0(@types/node@26.6.12)(typescript@7.0.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
       cjs-module-lexer: 1.2.3
       esbuild: 0.28.2
-      miniflare: 5.20261210.0(@types/node@26.6.12)
+      miniflare: 5.20261210.1(@types/node@26.6.12)
       vitest: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(msw@2.15.0(@types/node@26.6.12)(typescript@7.0.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       zod: 4.6.6
     transitivePeerDependencies:
@@ -3372,22 +3363,6 @@ snapshots:
       sharp: 0.35.5(@types/node@26.6.12)
       undici: 8.13.1
       workerd: 1.20261208.1
-      ws: 8.23.1
-      youch: 4.1.0-beta.10
-      zod: 4.6.6
-    transitivePeerDependencies:
-      - '@types/node'
-      - bufferutil
-      - utf-8-validate
-
-  miniflare@5.20261210.0(@types/node@26.6.12):
-    dependencies:
-      '@cloudflare/workers-types': 5.20261210.1
-      '@cspotcode/source-map-support': 0.8.1
-      '@types/ws': 8.5.10
-      sharp: 0.35.5(@types/node@26.6.12)
-      undici: 8.13.1
-      workerd: 1.20261210.1
       ws: 8.23.1
       youch: 4.1.0-beta.10
       zod: 4.6.6
