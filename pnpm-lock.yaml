@@ -190,10 +190,10 @@ importers:
         version: 1.6.4(hono@5.0.3)(zod@4.6.7)
       '@sentry/cloudflare':
         specifier: 11.27.0
-        version: 11.27.0(@cloudflare/config@1.1.1)(@cloudflare/workers-types@5.20261208.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+        version: 11.27.0(@cloudflare/config@1.2.0)(@cloudflare/workers-types@5.20261208.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@sentry/hono':
         specifier: 11.27.0
-        version: 11.27.0(@cloudflare/workers-types@5.20261208.1)(@sentry/cloudflare@11.27.0(@cloudflare/config@1.1.1)(@cloudflare/workers-types@5.20261208.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(hono@5.0.3)
+        version: 11.27.0(@cloudflare/workers-types@5.20261208.1)(@sentry/cloudflare@11.27.0(@cloudflare/config@1.2.0)(@cloudflare/workers-types@5.20261208.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(hono@5.0.3)
       fetch-extras:
         specifier: 3.2.1
         version: 3.2.1
@@ -205,8 +205,8 @@ importers:
         version: 4.6.7
     devDependencies:
       '@cloudflare/vite-plugin':
-        specifier: 2.0.3
-        version: 2.0.3(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261208.1)
+        specifier: 2.1.0
+        version: 2.1.0(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261210.1)
       '@cloudflare/vitest-plugin':
         specifier: 1.12.0
         version: 1.12.0(@types/node@26.6.12)(vitest@5.1.2(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(msw@2.15.0(@types/node@26.6.12)(typescript@7.0.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))
@@ -248,20 +248,20 @@ packages:
   '@cloudflare/build-output-utils@1.0.1':
     resolution: {integrity: sha512-Xd0rKSw/KelBtRo49/ifucDtDiu7Oty9EwSCzeIKk85G0KjGHscwztplZwWRqB2u7ohZ9F9WonRCKKnH8iv2tg==}
 
-  '@cloudflare/build-output-utils@1.0.2':
-    resolution: {integrity: sha512-ieml+wOE2dVu+D5RhVF2cFMnEgR1ic+jZzEfrsYd2kUCJIeQYLJI/n35eLqMtneG+XNzNK2AQm/zvbzvWrOCpQ==}
+  '@cloudflare/build-output-utils@1.0.3':
+    resolution: {integrity: sha512-TuRPmLu2D9aVwgla6i1piOjbtLn6Za/U84km4Gw+9AV7VKlZ3PNSehEUtt/WTmmLg2ZbjVXYC+bjNkjA5NYXqg==}
 
   '@cloudflare/config@1.1.0':
     resolution: {integrity: sha512-hcItHRDwhOmVdgiQ1ImzBhTk+SMbuIVECxZijpLmYpysX4j77XkddgO344BHDYbaKmI0dj6ABzUkZW5f28i5Ig==}
 
-  '@cloudflare/config@1.1.1':
-    resolution: {integrity: sha512-5PrhlRNmpxgL8G/RYcnCARZrc0nYNaBncC02XaJcx/JZEl2d4NABXRLjbl2oOMs7OlTTNFOv/spD4iMli4jJmA==}
+  '@cloudflare/config@1.2.0':
+    resolution: {integrity: sha512-C4pVwVn73DQugjS6fd+KK03MifuATbxaUoVrdrRCVyoK2FGjC1OYvqS35Q5HmtXSDWVBn38ZlcXWFkXqZk5wVQ==}
 
   '@cloudflare/runtime-types@1.0.2':
     resolution: {integrity: sha512-HEX/qf9WPK/DJq9/Bz8gz/r6jOMACViiwlKmEqYqLPz0C6KuoTj/cUY2+RJXpVpUYE8AxOPfTbNnLVFrIefvbA==}
 
-  '@cloudflare/runtime-types@1.0.3':
-    resolution: {integrity: sha512-8aexgsFJLAol594EYQZl6IUh32+yYLCix5iyg7tK1jIoJjwR9t+RQZHz5zwznonmJhbPW2clpl0AtzMwm7DzHg==}
+  '@cloudflare/runtime-types@1.0.4':
+    resolution: {integrity: sha512-Lmj30VSo5+d5qvlAu8y8KyV9CyPgbWPmW5Yr0XN42eHqqfPh8L/iKAvMLiMnTsc+azeQ74FfWYDO8EZuQvFrjQ==}
 
   '@cloudflare/unenv-preset@2.16.2':
     resolution: {integrity: sha512-JBP1+Z7ZSNG/d4mRP+y8VC5dka3tZVMLEZRvS+rzQ4DGV1EoxRFQckcJTTkXbHSQiTj0DtNI01Zwb/V2fX0mvQ==}
@@ -272,8 +272,8 @@ packages:
       workerd:
         optional: true
 
-  '@cloudflare/vite-plugin@2.0.3':
-    resolution: {integrity: sha512-pHVIppqwp3C1yldPAawlV6k8U3chL7NMFqhRfinksDJQCgNbLSS8rGYThxB4rZzOohe4mykO2RiJYhwNNQSNbg==}
+  '@cloudflare/vite-plugin@2.1.0':
+    resolution: {integrity: sha512-b0IsqwseGSxAfHfRHSTVNIbTifQG8oSIIrzrwvX+mqklfZ6M/tUelaYOk34d1Bu8sfIkBtkHSsZgrJTw/dlP4g==}
     peerDependencies:
       vite: ^7.0.0 || ^8.0.0
 
@@ -1858,15 +1858,6 @@ packages:
       kerberos:
         optional: true
 
-  miniflare@5.20261208.1:
-    resolution: {integrity: sha512-sw2IubEPKq5wjnFbSUUsb3kFv2VBaAKf52rzM9FZbAR1Le0euWVSAIfb1BIcpsE42kShKYl6zmsrpI5uDkELOQ==}
-    engines: {node: '>=22.19.0'}
-    peerDependencies:
-      kerberos: ^2.0.0
-    peerDependenciesMeta:
-      kerberos:
-        optional: true
-
   miniflare@5.20261210.0:
     resolution: {integrity: sha512-qATBxbLkP/KME6jti28OziYu9PAIbVhbFVmrY4SAbWfl1dkgWC2xKlekh5LzflY5QxROwqq/rsf6FMbrEtyB+w==}
     engines: {node: '>=22.19.0'}
@@ -2273,15 +2264,15 @@ snapshots:
     dependencies:
       '@cloudflare/config': 1.1.0
 
-  '@cloudflare/build-output-utils@1.0.2':
+  '@cloudflare/build-output-utils@1.0.3':
     dependencies:
-      '@cloudflare/config': 1.1.1
+      '@cloudflare/config': 1.2.0
 
   '@cloudflare/config@1.1.0':
     dependencies:
       zod: 4.6.6
 
-  '@cloudflare/config@1.1.1':
+  '@cloudflare/config@1.2.0':
     dependencies:
       zod: 4.6.6
 
@@ -2295,29 +2286,29 @@ snapshots:
       - kerberos
       - utf-8-validate
 
-  '@cloudflare/runtime-types@1.0.3(@types/node@26.6.12)':
+  '@cloudflare/runtime-types@1.0.4(@types/node@26.6.12)':
     dependencies:
-      miniflare: 5.20261208.1(@types/node@26.6.12)
-      workerd: 1.20261208.1
+      miniflare: 5.20261210.0(@types/node@26.6.12)
+      workerd: 1.20261210.1
     transitivePeerDependencies:
       - '@types/node'
       - bufferutil
       - kerberos
       - utf-8-validate
 
-  '@cloudflare/unenv-preset@2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261208.1)':
+  '@cloudflare/unenv-preset@2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261210.1)':
     dependencies:
       unenv: 2.0.0-rc.24
     optionalDependencies:
-      workerd: 1.20261208.1
+      workerd: 1.20261210.1
 
-  '@cloudflare/vite-plugin@2.0.3(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261208.1)':
+  '@cloudflare/vite-plugin@2.1.0(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261210.1)':
     dependencies:
-      '@cloudflare/build-output-utils': 1.0.2
-      '@cloudflare/config': 1.1.1
-      '@cloudflare/runtime-types': 1.0.3(@types/node@26.6.12)
-      '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261208.1)
-      miniflare: 5.20261208.1(@types/node@26.6.12)
+      '@cloudflare/build-output-utils': 1.0.3
+      '@cloudflare/config': 1.2.0
+      '@cloudflare/runtime-types': 1.0.4(@types/node@26.6.12)
+      '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261210.1)
+      miniflare: 5.20261210.0(@types/node@26.6.12)
       unenv: 2.0.0-rc.24
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       ws: 8.23.1
@@ -2982,7 +2973,7 @@ snapshots:
       oxc-parser: 0.152.0
       sentry: 0.50.0
 
-  '@sentry/cloudflare@11.27.0(@cloudflare/config@1.1.1)(@cloudflare/workers-types@5.20261208.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
+  '@sentry/cloudflare@11.27.0(@cloudflare/config@1.2.0)(@cloudflare/workers-types@5.20261208.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@sentry/bundler-plugins': 11.27.0
@@ -2992,7 +2983,7 @@ snapshots:
       '@sentry/server-utils': 11.27.0
       magic-string: 0.30.21
     optionalDependencies:
-      '@cloudflare/config': 1.1.1
+      '@cloudflare/config': 1.2.0
       '@cloudflare/workers-types': 5.20261208.1
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
@@ -3005,14 +2996,14 @@ snapshots:
     dependencies:
       '@sentry/conventions': 0.38.0
 
-  '@sentry/hono@11.27.0(@cloudflare/workers-types@5.20261208.1)(@sentry/cloudflare@11.27.0(@cloudflare/config@1.1.1)(@cloudflare/workers-types@5.20261208.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(hono@5.0.3)':
+  '@sentry/hono@11.27.0(@cloudflare/workers-types@5.20261208.1)(@sentry/cloudflare@11.27.0(@cloudflare/config@1.2.0)(@cloudflare/workers-types@5.20261208.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(hono@5.0.3)':
     dependencies:
       '@sentry/core': 11.27.0
       '@sentry/server-utils': 11.27.0
       hono: 5.0.3
     optionalDependencies:
       '@cloudflare/workers-types': 5.20261208.1
-      '@sentry/cloudflare': 11.27.0(@cloudflare/config@1.1.1)(@cloudflare/workers-types@5.20261208.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+      '@sentry/cloudflare': 11.27.0(@cloudflare/config@1.2.0)(@cloudflare/workers-types@5.20261208.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
 
   '@sentry/opentelemetry@11.27.0(@opentelemetry/api@1.9.1)':
     dependencies:
@@ -3365,22 +3356,6 @@ snapshots:
       '@jridgewell/sourcemap-codec': 1.6.0
 
   miniflare@5.20261208.0(@types/node@26.6.12):
-    dependencies:
-      '@cloudflare/workers-types': 5.20261208.1
-      '@cspotcode/source-map-support': 0.8.1
-      '@types/ws': 8.5.10
-      sharp: 0.35.5(@types/node@26.6.12)
-      undici: 8.13.1
-      workerd: 1.20261208.1
-      ws: 8.23.1
-      youch: 4.1.0-beta.10
-      zod: 4.6.6
-    transitivePeerDependencies:
-      - '@types/node'
-      - bufferutil
-      - utf-8-validate
-
-  miniflare@5.20261208.1(@types/node@26.6.12):
     dependencies:
       '@cloudflare/workers-types': 5.20261208.1
       '@cspotcode/source-map-support': 0.8.1
