@@ -27,7 +27,7 @@
 		"@msw/cloudflare": "0.1.0",
 		"@types/node": "26.6.12",
 		"cf": "1.1.0",
-		"knip": "6.56.0",
+		"knip": "6.56.2",
 		"msw": "2.15.0",
 		"oxfmt": "0.83.0",
 		"typescript": "7.0.2",
