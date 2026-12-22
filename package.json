@@ -14,7 +14,7 @@
 		"type-check": "cf workers types && tsc --noEmit && tsc --noEmit -p test/tsconfig.json"
 	},
 	"dependencies": {
-		"@hono/zod-openapi": "1.6.4",
+		"@hono/zod-openapi": "1.6.5",
 		"@sentry/cloudflare": "11.28.0",
 		"@sentry/hono": "11.28.0",
 		"fetch-extras": "3.2.1",
