@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@hono/zod-openapi':
-        specifier: 1.7.2
-        version: 1.7.2(hono@5.0.6)(zod@4.6.7)
+        specifier: 1.7.3
+        version: 1.7.3(hono@5.0.6)(zod@4.6.7)
       '@sentry/cloudflare':
         specifier: 11.29.0
         version: 11.29.0(@cloudflare/config@1.3.1)(@cloudflare/workers-types@5.20261217.1)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
@@ -478,8 +478,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@hono/zod-openapi@1.7.2':
-    resolution: {integrity: sha512-1a+1zbc+QOG+oTqyHcG/WYz62p4nV9AWJgCAfx2m0WgACX1ZzIMztTNVk3LzcwboNF6gjkumwDNbEnfA2jUJ5w==}
+  '@hono/zod-openapi@1.7.3':
+    resolution: {integrity: sha512-sz3KtEuEFM8jCo9Vi7HdT2RFF6hvv8ZWWQGw2ZmncU1BleLf42DlGg8H+xLdjmCFDuX706qYIVYa/r/3y9BoHA==}
     engines: {node: '>=16.0.0'}
     peerDependencies:
       hono: '>=4.13.18'
@@ -2382,7 +2382,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/zod-openapi@1.7.2(hono@5.0.6)(zod@4.6.7)':
+  '@hono/zod-openapi@1.7.3(hono@5.0.6)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
       '@hono/zod-validator': 0.9.3(hono@5.0.6)(zod@4.6.7)
